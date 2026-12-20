@@ -9,11 +9,11 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
         android:text="AUDIT PRIVACY"
-        android:textSize="24sp"
-        android:textStyle="bold"
         android:textColor="#3DDC84"
-        android:layout_marginBottom="24dp"/>
+        android:textSize="24sp"
+        android:textStyle="bold" />
 
     <TextView
         android:id="@+id/tvSystemStatus"
@@ -43,10 +43,10 @@
             android:id="@+id/tvAppList"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Scan en cours..."
             android:fontFamily="monospace"
-            android:textSize="12sp"
-            android:textColor="#E2E8F0"/>
+            android:text="Scan en cours..."
+            android:textColor="#E2E8F0"
+            android:textSize="12sp" />
     </ScrollView>
 
 </LinearLayout>

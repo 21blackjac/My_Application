@@ -1,7 +1,80 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-             android:orientation="vertical"
-             android:layout_width="match_parent"
-             android:layout_height="match_parent">
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#E5D52B">
+
+    <EditText
+        android:id="@+id/nombre1"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Taper un nombre"
+        android:inputType="numberDecimal|numberSigned"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:layout_marginBottom="12dp"/>
+
+    <EditText
+        android:id="@+id/nombre2"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Taper un nombre"
+        android:inputType="numberDecimal|numberSigned"
+        android:background="#FFFFFF"
+        android:padding="10dp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnMoins"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="-"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_purple"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnMultiplier"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="×"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_purple"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnDiviser"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="÷"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_purple"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnAddition"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:text="+"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/button_purple"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/textResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="#1A1A1A"
+        android:textSize="22sp"
+        android:textStyle="bold" />
 
 </LinearLayout>
