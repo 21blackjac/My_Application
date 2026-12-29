@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#F4F6FA">
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Android Widgets" android:textColor="#172554" android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:layout_marginBottom="16dp" android:text="Try each control. Scroll down to see them all." android:textColor="#526174" android:textSize="16sp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Text and input" android:textColor="#172554" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="TextView: this is a label." android:textColor="#334155" android:textSize="16sp" />
+            <EditText android:id="@+id/nameInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="EditText: enter your name" android:inputType="textPersonName" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Choices" android:textColor="#172554" android:textSize="20sp" android:textStyle="bold" />
+            <CheckBox android:id="@+id/sampleCheckBox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="CheckBox: I like Android" />
+            <RadioGroup android:id="@+id/sampleRadioGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <RadioButton android:id="@+id/radioBeginner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="Beginner" />
+                <RadioButton android:id="@+id/radioIntermediate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Intermediate" />
+            </RadioGroup>
+            <Switch android:id="@+id/sampleSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Switch: turn this on" />
+            <Spinner android:id="@+id/sampleSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Buttons and feedback" android:textColor="#172554" android:textSize="20sp" android:textStyle="bold" />
+            <Button android:id="@+id/showButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show my choices" />
+            <Button android:id="@+id/toastButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Show a small message" />
+            <TextView android:id="@+id/widgetResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:padding="12dp" android:background="#E0E7FF" android:text="Your choices will appear here." android:textColor="#172554" />
+            <RatingBar android:id="@+id/sampleRating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:numStars="5" android:rating="3" android:stepSize="1" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Slider and progress" android:textColor="#172554" android:textSize="20sp" android:textStyle="bold" />
+            <TextView android:id="@+id/seekValue" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Slider value: 40%" android:textColor="#334155" />
+            <SeekBar android:id="@+id/sampleSeekBar" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="40" />
+            <ProgressBar android:id="@+id/sampleProgress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="100" android:progress="40" />
+            <ProgressBar android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="12dp" />
+            <View android:layout_width="match_parent" android:layout_height="20dp" />
+        </LinearLayout>
+    </ScrollView>
+    <include layout="@layout/bottom_nav" />
+</LinearLayout>
